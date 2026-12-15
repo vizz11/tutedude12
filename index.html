@@ -2,15 +2,101 @@
 <html>
   <head>
     <title>Hello, World!</title>
+    <style>
+      body{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .header
+      {
+        display: flex;
+        justify-content: space-between;
+        background-color: slategrey;
+        color: white;
+width: 100%;
+      height: 200px;
+      position: sticky;
+      top: 0;
+
+      }
+
+      .clm1
+      {
+        padding: 2rem;
+display: flex;
+flex-direction: column;
+gap: 5rem;
+}
+.btntxt{
+  border: none;
+  padding: 0.5rem;
+  width: 100px;
+  background-color: greenyellow;
+  color: black;
+  border-radius: 5px;
+
+}
+.itxt
+{
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+
+}
+.rgtside
+{
+  padding: 0.5rem;
+}
+.cbox ul li
+{
+  font-size: 1.2rem;
+  list-style-type: none;
+  letter-spacing: 2px;
+  font-weight: 300;
+}
+.cbox
+{
+  width: auto;
+  height: 100px;
+  border: 3 solid black;
+padding: 1rem 0 1rem 0;
+  margin-top: 1rem;
+margin:1rem; 
+   background-color: palevioletred;
+  color: yellow;
+}
+.fbox {
+  
+}
+#content
+{
+  display: grid;
+   gap: 1rem;
+   grid-template-columns: repeat(3, 1fr);
+  position: static ;
+ width: 100%;
+}
+      }
+    </style>
   </head>
   <body>
-      <ul>
-        <li>Find the maximum Number in the array </li>
-        <li>Calculate the sum of all elements in the array</li>
-        <li>count the number of odd numbers in the array</li>
-        <li>use a dummy array for testing purpose</li>
-      </ul>
-    
+<div class="header" >
+  <div class="lftside">
+    <div class="clm1">
+      <div>Hi , UserName</div>
+        <div><input type="text" placeholder="Names search" class="itxt" id="stxt"  maxlength="13" />
+         <button  onclick="filterCustomer()" class="btntxt">Search</button> 
+       </div>
+    </div>
+  </div>
+   <div class="rgtside">
+    <button class="btntxt">Login</button>
+  </div>
+</div>
+
+<div id="content"></div>
       <script src="script.js"></script>
   </body>
 </html>
