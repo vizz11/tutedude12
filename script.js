@@ -1,33 +1,34 @@
-function divdedProm(one,two)
-{
-	return new Promise((resolve,reject)=>{
-	if(two ===0)
-	{
-		reject(new Error("You can't divided byy zero"));
-	}
-	else 
-	{
-     const result = one / two;
-     resolve(result);
-	}
+//add color to boxes
+const allboxes = ['box1', 'box2', 'box3', 'box4'];
+
+
+allboxes.forEach(id => {
+    const box = document.getElementById(id);
+    
+    if (box) {
+        box.onclick = function() {
+          
+            const colorName = this.innerText.trim();
+         
+
+           this.style.backgroundColor=colorName;
+            // if(colorName)
+            // {
+            // 	id.classList.add(colorName);
+            // }	
+          
+        };
+    }
 });
-}
 
-async function divided(first,second)
-{
-	try
-	{
-		const calc = await divdedProm(first,second);
-		console.log(first + " divided by " + second + "= " + calc);
-	}
-	catch (error)
-	{
-		console.log("Error!", error.message);
-	}
-}
 
-divided(70,5);
-divided(11,2);
-divided(63,7);
-divided(5,0);
-divided(64,8);
+const txt = document.getElementById("inj");
+	const lab = document.getElementById("heading");
+
+
+  pasval.addEventListener("click", function() {
+ 
+      lab.innerHTML ="Hello " + txt.value;
+      
+    });
+
