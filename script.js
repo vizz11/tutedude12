@@ -1,34 +1,113 @@
-//add color to boxes
-const allboxes = ['box1', 'box2', 'box3', 'box4'];
+
+const scd = [];
+const fst = [
+  { id: 1, name: "Dying Color", Price: 120, Image: "./asset/image1.jpeg" },
+  { id: 2, name: "Dry clean", Price: 40,Image:"./asset/image2.jpeg" },
+  { id: 3, name: "Ironing", Price: 80 ,Image:"./asset/image3.jpg"  },
+  { id: 4, name: "Wash and fold", Price: 120 ,Image:"./asset/image4.jpeg" },
+  { id: 5, name: "Washing", Price: 120 ,Image:"./asset/image5.jpeg" }
+];
+const lab1 = document.getElementById('one');
+const lab2 = document.getElementById('two');
+lab2.textContent = scd.join(',');
+const intly = document.getElementById('landry');
+const snam = document.getElementById('nam');
+const sprc = document.getElementById('prc');
+const total = document.getElementById('tot');
+  const submitBtn = document.getElementById('ers');
+const tips = document.getElementById('ertip');
+preview();
+
+  if (scd.length === 0) {
+    document.getElementById("two").innerHTML = "<p>No Service Added.</p>";
+    submitBtn.disabled = true;
+
+  }
+function preview()
+{
+intly.src = fst[0].Image;
+intly.alt = fst[0].name;
+snam.textContent=(fst[0].name);
+sprc.textContent=(fst[0].Price );
+}
+function swaparry()
+{   
+
+if(fst.length ==0)
+	{
+  
+   lab1.textContent ='no data in skip or add';
+ }
+ else
+ {
+ 	const swap = fst.shift();
+ scd.push(swap);
+ submitBtn.disabled = false;
+total.textContent = scd.reduce((sum, first) => sum + first.Price, 0);
+ two.innerHTML = scd
+  .map((data, index) => `<div class='hor'><span>${index + 1} </span><span class='spc'>${data.name}</span><span class='spc'>${data.Price }</span></div>`)
+  .join('');
+ // lab2.textContent = scd.name,scd.Price;
+  nam.textContent = fst[0].name;
+ prc.textContent = fst[0].Price;
+
+  preview()
+ 	
+ }
+}
+function skipcinaku(){
+
+const skipbid = fst.shift();
+fst.push(skipbid);
+intly.src = fst[0].Image;
+intly.alt = fst[0].name
+ nam.textContent = fst[0].name;
+ prc.textContent = fst[0].Price;
+}
+function errs ()
+
+{
+if (myform.checkValidity()) {
+  alert('Thank You for appointment with us');
+} else {
+  ertip.innerHTML = 'Please fill all the contact details'
+  ertip.style.color ="red";
+}
+}
 
 
-allboxes.forEach(id => {
-    const box = document.getElementById(id);
+ const container = document.getElementById("fbox");
+const imgsv = document.getElementById('imgid');
+
+
+// function revswap()
+// {   
+//  if(scd.length !==0)
+//  {
     
-    if (box) {
-        box.onclick = function() {
-          
-            const colorName = this.innerText.trim();
-         
+//  const chapa = scd.pop();
+//   fst.push(chapa);
+//  one.innerHTML = fst
+//   .map(data => `<li for="user-${data.id}">${data.name}${data.Price}</li>`)
+//   .join('');
+//  two.innerHTML = scd
+//   .map(data => `<li for="user-${data.id}">${data.name}${data.Price}</li>`)
+//   .join('');
+//  const lastAlt = fst[fst.length - 1];
+//  lab1.textContent = lastAlt.name,lastAlt.Price;
 
-           this.style.backgroundColor=colorName;
-            // if(colorName)
-            // {
-            // 	id.classList.add(colorName);
-            // }	
-          
-        };
-    }
-});
-
-
-const txt = document.getElementById("inj");
-	const lab = document.getElementById("heading");
+//  }
+//  else
+//  { 
+//    lab2.textContent ='no data in array'
+//  }
+// }
 
 
-  pasval.addEventListener("click", function() {
- 
-      lab.innerHTML ="Hello " + txt.value;
-      
-    });
+  // container.innerHTML = ` 
+  //     <img src ='${fst[0].Image}' width='100px' height='120px' alt="${fst[0].name}" />
+  //     <span>${fst.name}</span>
+  //     <span>${fst.Price}</span>
+  // `;
 
+// const total = cart.reduce((sum, product) => sum + product.price, 0);
