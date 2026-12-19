@@ -24,18 +24,22 @@ preview();
     submitBtn.disabled = true;
 
   }
+      const current =0;
 function preview()
 {
+
 intly.src = fst[0].Image;
 intly.alt = fst[0].name;
 snam.textContent=(fst[0].name);
 sprc.textContent=(fst[0].Price );
+
 }
 function swaparry()
 {   
 
 if(fst.length >0)
   {
+
   const swap = fst.shift();
  scd.push(swap);
  submitBtn.disabled = false;
@@ -44,26 +48,29 @@ total.textContent = scd.reduce((sum, first) => sum + first.Price, 0);
   .map((data, index) => `<div class='hor'><span>${index + 1} </span><span class='spc'>${data.name}</span><span class='spc'>${data.Price }</span></div>`)
   .join('');
  // lab2.textContent = scd.name,scd.Price;
+  preview();
  }
  else
  {
   intly.src='./asset/Thk.png'
-  nam.textContent = 'sorry';
- prc.textContent = 'no more service';
+  nam.textContent = 'You';
+ prc.textContent = 'Added all service';
 
      intly.alt= 'no service';
 
  }
 }
 function skipcinaku(){
-if(fst.length !==0)
+if(fst.length >1)
   {
+
 const skipbid = fst.shift();
 fst.push(skipbid);
-intly.src = fst[0].Image;
-intly.alt = fst[0].name
- snam.textContent = fst[0].name;
- sprc.textContent = fst[0].Price;
+preview();
+// intly.src = fst[0].Image;
+// intly.alt = fst[0].name
+//  nam.textContent = fst[0].name;
+//  prc.textContent = fst[0].Price;
 
 }
 else
