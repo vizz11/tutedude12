@@ -15,6 +15,7 @@ const snam = document.getElementById('nam');
 const sprc = document.getElementById('prc');
 const total = document.getElementById('tot');
   const submitBtn = document.getElementById('ers');
+  const skeep = document.getElementById('skp');
 const tips = document.getElementById('ertip');
 preview();
 
@@ -33,14 +34,9 @@ sprc.textContent=(fst[0].Price );
 function swaparry()
 {   
 
-if(fst.length ==0)
-	{
-  
-   lab1.textContent ='no data in skip or add';
- }
- else
- {
- 	const swap = fst.shift();
+if(fst.length >0)
+  {
+  const swap = fst.shift();
  scd.push(swap);
  submitBtn.disabled = false;
 total.textContent = scd.reduce((sum, first) => sum + first.Price, 0);
@@ -48,28 +44,40 @@ total.textContent = scd.reduce((sum, first) => sum + first.Price, 0);
   .map((data, index) => `<div class='hor'><span>${index + 1} </span><span class='spc'>${data.name}</span><span class='spc'>${data.Price }</span></div>`)
   .join('');
  // lab2.textContent = scd.name,scd.Price;
-  nam.textContent = fst[0].name;
- prc.textContent = fst[0].Price;
+ }
+ else
+ {
+  intly.src='./asset/Thk.png'
+  nam.textContent = 'sorry';
+ prc.textContent = 'no more service';
 
-  preview()
- 	
+     intly.alt= 'no service';
+
  }
 }
 function skipcinaku(){
-
+if(fst.length !==0)
+  {
 const skipbid = fst.shift();
 fst.push(skipbid);
 intly.src = fst[0].Image;
 intly.alt = fst[0].name
- nam.textContent = fst[0].name;
- prc.textContent = fst[0].Price;
+ snam.textContent = fst[0].name;
+ sprc.textContent = fst[0].Price;
+
+}
+else
+{
+  lab1.textContent = "No Service to Skip"
+}
 }
 function errs ()
 
 {
 if (myform.checkValidity()) {
-  alert('Thank You for appointment with us');
-} else {
+  alert('Thank You for Booking with us');
+} 
+else {
   ertip.innerHTML = 'Please fill all the contact details'
   ertip.style.color ="red";
 }
