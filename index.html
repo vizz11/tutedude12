@@ -171,6 +171,14 @@ input:focus {
   border-radius: 5px;
 
 }
+.btnorg:disabled
+{
+  background-color: #cccccc;
+  color: #666666;
+  cursor: not-allowed;
+  opacity: 0.65;
+
+}
 .cont
 {
   width: 100%;
@@ -294,7 +302,7 @@ margin-left: 0;
 		<span id="prc" class="blbtn1" style=" margin-right: 1rem;"></span>
 		
 </br></br>
-		<div style="margin-top: 1rem;"><button class="btnorg" onclick="skipcinaku()">skip</button>
+		<div style="margin-top: 1rem;"><button class="btnorg" id="skp" onclick="skipcinaku()">skip</button>
 	<button id="sp" class="btnorg" onclick="swaparry()">Add Service</button></br>
   <label id='one' style="padding:1.5rem;"></label></div>
     </div>
@@ -322,7 +330,7 @@ margin-left: 0;
             <input type="Email" required /> 
     		<input type="text" required /> 
       </div></div>
-    		<button type="submit" id="ers" class="blbtn">Book Now</button>
+    		<button type="submit" id="ers" onclick="errs()" class="blbtn">Book Now</button>
 
     	</form>
 	<div class="ertip"></div>
