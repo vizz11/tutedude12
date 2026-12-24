@@ -1,348 +1,175 @@
 <!DOCTYPE html>
 <html>
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title></title>
-<style>
-	body{
-margin: 0;
-padding: 0;
-background-color: bisque;
-box-sizing: border-box;
+  <head>
+    <title>Laundry  WebSite</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+  <body>
+     <div class="navbar">
+  <div class="logo"><img  class="logoimg" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxKafbueyGZXuNN9RnoNVkSRovsOSd8hS26KUh-2cBxw&s=10" width="100" height="100"></div>
+  <div class="right-group">
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+       <li><a href="#">Services Us</a></li>
+      <li><a href="#">About Us</a></li>
+       <li><a href="#">Contact Us</a></li>
+    </ul>
+   
+  </div>
+   <div class="username">Username</div>
+</div>
 
-}
-
-/* Reset default margins */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
-/* Main Header Container */
-.navbar {
-  display: flex;
-  justify-content: space-between; /* Pushes left, center, and right apart */
-  align-items: center;            /* Vertically centers all items */
-  background-color: #1e293b;
-  color: #ffffff;
-  padding: 15px 30px;
-}
-
-/* Left: Logo */
-.navbar-logo a {
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 1.5rem;
-  font-weight: bold;
-}
-
-/* Center: Navigation Links */
-.navbar-links ul {
-  display: flex;
-  list-style: none;
-  gap: 25px; /* Space between links */
-}
-
-.navbar-links a {
-  color: #cbd5e1;
-  text-decoration: none;
-  font-size: 1rem;
-  transition: color 0.3s ease;
-}
-
-.navbar-links a:hover {
-  color: #ffffff;
-}
-
-/* Right: Username & Avatar */
-.navbar-user {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  cursor: pointer;
-}
-.blbtn
-{
-  background-color: royalblue;
-  width: auto;
-  height: auto;
-  font-size: 1rem;
-  color: white;
-  border-radius: 5px;
-  padding: 0.7rem;
-  font-weight: 800;
-  border: none;
-}
-.blbtn:disabled {
-  background-color: #cccccc;
-  color: #666666;
-  cursor: not-allowed;
-  opacity: 0.65;
-}
-.blbtn1
-{
-  background-color:lightseagreen;
-  width: auto;
-  height: auto;
-  font-size: 1rem;
-  color: white;
-  border-radius: 5px;
-  padding: 0.5rem;
-  font-weight: 600;
-  border: none;
-}
-.user-avatar {
-  background-color: #3b82f6;
-  color: #ffffff;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 0.85rem;
-  font-weight: bold;
-}
-
-.username {
-  font-size: 0.95rem;
-  font-weight: 500;
-}
-
-/* Responsive: Stack items on small mobile screens */
-@media (max-width: 768px) {
-  .navbar {
-    flex-direction: column;
-    gap: 15px;
-  }
-}
-
-form {
-  display: flex;
-padding: 1rem;
-  flex-direction: column;
-}
-
-input {
-  border: 1 solid grey;
-  width: 120px;
-  padding: 5px;
-  margin-left: 5px;
-}
-input:focus {
-  outline: none;
-}
-.form-row {
-  width: auto;
-  display: flex;
-  justify-items: space-between;
-  margin-left: 0;
-}
-.form-group {
-  display: flex;
-  justify-content: space-between;
-  align-items: center; /* Vertically centers label and input */
-  width: 100%;
-}
-
-.form-group label {
-  width: 40%;
-  margin-bottom: 0.5rem;
-}
-
-.form-group input {
-  margin-bottom: 0.5rem;
-  width: 55%; /* Leaves 5% space in between */
-}
-#ers
-{
-  margin-top: 1.8rem;
-}
-.btnorg
-{
-  padding: 1rem;
-  color: black;
-  background-color: orange;
-  margin-right: 1.2rem;
-  border: none;
-  border-radius: 5px;
-
-}
-.btnorg:disabled
-{
-  background-color: #cccccc;
-  color: #666666;
-  cursor: not-allowed;
-  opacity: 0.65;
-
-}
-.cont
-{
-  width: 100%;
-  height: auto;
-  margin-top: 2rem;
-  display: flex;
-
-  flex-direction: row;
-  justify-content: space-between;
-}
-.lfside
-{
-  height: auto;
-  margin-left: 5rem;
- text-align: center;
-  background-color: white;
-  border-radius: 8px;
-  flex-basis: 30%;
-}
-.lfside1
-{
-  height: auto;
-  width: 30%;
-  margin-left: 5rem;
-  background-color: white;
-  border-radius: 8px;
-  flex-basis: 30%;
-  padding-bottom: 2rem;
-}
-.hor
-{
-	display: flex;
-	padding: 1rem;
-	justify-content: space-evenly;
-  
-}
-.two {
-  counter-reset: item-counter;
-}
-.two.hor span
-{
-
-}
-.two .hor span::before {
-  content: counter(item-counter) ". ";
-  font-weight: bold;
-}
-.spc
-{
-	width: 100px;
-	margin-left: 0px;
-}
-.rtside
-{
-  width: 300px;
-  margin-right: 5rem;
-  text-align: center;
-  justify-content: space-between;
-  height: auto;
-  border-radius: 8px;
-  background-color: white;
-  flex-basis: 50%;
-}
-.rtside1
-{
-  width: 300px;
-  margin-right: 5rem;
-  text-align: center;
-  justify-content: space-between;
-  height: auto;
-  border-radius: 8px;
-  background-color: white;
-  flex-basis: 50%;
-}
-.bill
-{
-width: 100px;
-padding: 3rem;
-margin-left: 0;
-}
-#one{
-	color: red;
-}
-</style>
-</head>
-<body>
-	 <header class="navbar">
-    <div class="navbar-logo">
-      <a href="#">LaundryLogo</a>
-    </div>
-
-    <nav class="navbar-links">
-      <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Services</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
-
-  
-    <div class="navbar-user">
-      <span class="user-avatar">VK</span>
-      <span class="username">Vivek</span>
-    </div>
-  </header>
-	  <div id='fbox' class="cont">
-	  	
+<div class="main">
+  <div class="leftside">
+    <p class="dymtxt">Revitalize Your Clothes with Expert </p>
+    <h1 style="color:skyblue; font-size: bold;" class="dymtxt">Laundry Services!</h1>
+    <p style="color:grey;"> Professional laundry services offer a mix of wash-and-fold, dry cleaning, starching, and steam ironing to care for everyday and delicate garments</p>
+    <div>  <a href="#cart"><button class="blbtn" >Book a Service Today!</button></a></div>
+  </div>
+  <span class="rightside">
+    <img class="largimg" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo52OzpsyLGhjF_frMym7tzSXBa_YTycI-Bt5gh8D_HottaQ-cD9dwfpo&s=10" >
+  </span>
+</div>
+<div class="achiv">
+  <div class="cach" ><h1>Our achievements</h1></div>
+  <div class="eve"><h1>15+</h1><p>Laundry Services</p></div>
+  <div class="eve"><h1>240+</h1><p>Happy Customers</p></div>
+  <div class="eve"><h1>2+Yrs</h1><p>Experience</p></div>
+</div>
+<section id="cart">
+  <div id='fbox' class="cont">
+      
     <div class="lfside">
-    	<h1>Added Items</h1>
-    	<div style="font-size:800; font-size: 1rem;"><span>SNo</span><span class="bill">Service</span><span class="bill">Price</span></div>
-    	
-    		<div id='two'></div>
-	
+      <h1>List of Services</h1>
+      <div style="font-size:800; font-size: 1rem;"><span class="bill">Service</span><span class="bill">Price</span></div>
+      
+        <div id='two'>
+        </div>
+  
 
     </div>
     <div class="rtside">
     
-    	<img id="landry" src="" alt="Gallery Image" width="300" height="250"/>
-		</br></br><span class="blbtn1" id="nam" style=" margin-left: 1rem;"></span>
-		<span id="prc" class="blbtn1" style=" margin-right: 1rem;"></span>
-		
-</br></br>
-		<div style="margin-top: 1rem;"><button class="btnorg" id="skp" onclick="skipcinaku()">skip</button>
-	<button id="sp" class="btnorg" onclick="swaparry()">Add Service</button></br>
-  <label id='one' style="padding:1.5rem;"></label></div>
+<h1>Added Items</h1>
+      <div class="hed" style="font-size:800; margin-left: 2rem;  height: auto; width: 100%; font-size: 1rem;"><span>SNo</span><span class="bill">Service</span><span class="bill">Price</span>
+      <div id="output" ></div>
+        <div id="errorlogy"></div>
     </div>
-   </div>
-   <div>
-   	<div class="lfside1">
-    	<div><span style="font-size:1.2rem; font-weight: 600;">Total</span><span style="font-size:1.2rem;  float: right; margin-right: 3.5rem; font-weight: 600;" id="tot"></span></div>
-    </div>
-    <div class="rtside">
-    </div>
-    </div>
-    
-        <div id='fbox' class="cont">
-        <div class="lfside1">
-    	<div><h1>Book Now</h1></div>
-    	<form id='myform'>
-    	<div class="form-row"><div class="form-group">	<label>Full name</label>
-    		<input type="text" required name=""></br></div></div>
-    		<div class="form-row">
+      
+        
+  <div><span style="font-size:1.2rem; font-weight: 600;">Total</span><span style="font-size:1.2rem;  float: right; margin-right: 3.5rem; font-weight: 600;" id="tot"></span></div>
+ <div><h1>Book Now</h1></div>
+      <form id='myform' onfocus="supri()">
+      <div class="form-row"><div class="form-group">  <label>Full name</label>
+        <input type="text" required name=""></br></div></div>
+        <div class="form-row">
           <div class="form-group">
         <label>Email Id</label><label style="padding-left: 2rem;">Phone number</label>
       </div></div>
-    		<div class="form-row">
+        <div class="form-row">
           <div class="form-group">
             <input type="Email" required /> 
-    		<input type="text" required /> 
+        <input type="text" required /> 
       </div></div>
-    		<button type="submit" id="ers" onclick="errs()" class="blbtn">Book Now</button>
+        <button type="submit" id="ers" onclick="errs()" class="blbtn">Book Now</button>
 
-    	</form>
-	<div class="ertip"></div>
+      </form>
+  <div id="ertip"></div>
+    </div>
 
-    </div>
-        <div class="rtside1">
-    	
-    </div>
    </div>
-	
-	
-	
-<script src="./script.js"></script>
-</body>
+</section>
+<section class="features-section">
+    <div class="features-grid">
+      
+      <div class="feature-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2h1xxl0-ePGaFfEzHrke2B_HvRRJ72blX2EsJDPEoKg&s=10" />
+        <h3>Premium Services</h3>
+        <p>Elevate your wardrobe with our meticulous dry cleaning, ensuring garments look and feel as good as new.</p>
+      </div>
+
+      <div class="feature-item">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4y46i9zfsLMT1pCj8_9eG5EOljaz8-9hOoJE0KYyiYA&s=10" />
+        <h3>Quick Support</h3>
+        <p>We're committed to providing prompt solutions to ensure your experience is smooth and worry-free.</p>
+      </div>
+
+      <div class="feature-item">
+       <img src="https://www.shutterstock.com/image-illustration/hassle-free-text-on-blue-260nw-1974699497.jpg" />
+        <h3>Hassle Free Delivery</h3>
+        <p>Enjoy seamless service with our convenient pickup and delivery options, tailored to your schedule.</p>
+      </div>
+
+      <div class="feature-item">
+        <img src="https://thumbs.dreamstime.com/b/affordable-prices-rubber-stamp-grunge-design-dust-scratches-effects-can-be-easily-removed-clean-crisp-look-color-82585198.jpg" />
+        <h3>Affordable Prices</h3>
+        <p>Experience exceptional care without breaking the bank - our affordable prices make laundry day stress-free.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="newsletter-section">
+    <div class="container newsletter-container">
+      <div class="newsletter-text">
+        <h2>Subscribe to our<br>newsletter.</h2>
+      </div>
+      
+      <form class="newsletter-form" >
+        <div class="input-row">
+          <input type="text" placeholder="Full name" required>
+          <input type="email" placeholder="Email" required>
+        </div>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container footer-grid">
+    
+      <div class="footer-col">
+        <p class="logo">
+          <img  class="logoimg" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxKafbueyGZXuNN9RnoNVkSRovsOSd8hS26KUh-2cBxw&s=10" width="100" height="100"></p>
+        <p>
+        <h4>About us</h4>
+        <p>Laundry shop with quick customer support<br>and customer high rating.</p>
+      </p>
+      </div>
+
+    
+      <div class="footer-col">
+        <h4>Important Links</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of use</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>mail@site.com</p>
+        <p>+91 01234 56789</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><img src="https://static.vecteezy.com/system/resources/thumbnails/023/986/885/small/instagram-logo-instagram-logo-transparent-instagram-icon-transparent-free-free-png.png" width="30" height="30" /></a>
+          <a href="#" aria-label="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/20/20673.png" width="30" height="30" /></a>
+          <a href="#" aria-label="Twitter"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd9OT4_4kr6V26wVRD7BY-t798XjdlUaDofguZbIiFN6eblKIn2qxBbMs&s=10" width="30" height="30" /></a>
+          <a href="#" aria-label="YouTube"><img src="https://static.vecteezy.com/system/resources/thumbnails/023/986/699/small/youtube-logo-youtube-logo-transparent-youtube-icon-transparent-free-free-png.png" width="40" height="40" /></a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  
+  <script src="./script.js"></script>
+  </body>
 </html>
