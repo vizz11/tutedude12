@@ -1,13 +1,11 @@
 * {
   margin: 0;
   padding: 0;
-  max-width: 100%;
   box-sizing: border-box;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 html{
    scroll-behavior: smooth;
-  max-width: 100%;
 }
 .navbar {
   width: 100%;
@@ -372,16 +370,12 @@ justify-self: top;
 }
 
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  
-}
+
 
 body {
   color: #333;
   line-height: 1.5;
+  max-width: 100%;
 }
 
 .container {
